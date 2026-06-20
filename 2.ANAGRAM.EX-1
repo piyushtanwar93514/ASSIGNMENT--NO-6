@@ -1,0 +1,9 @@
+#include<stdio.h>
+
+int main()
+{
+    char s1[]="listen";
+    char s2[]="silent";
+
+    printf("Anagram Example: %s %s",s1,s2);
+}
